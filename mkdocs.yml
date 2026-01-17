@@ -1,0 +1,29 @@
+site_name: Fede vegetar opskrifter
+site_author: Freja og opencode.
+use_directory_urls: false
+
+validation:
+  links:
+    not_found: ignore
+
+nav:
+  - Hjem: index.md
+  - Opskrifter: recipes.md
+  - Proteiner: tags.md
+  - Årstider: categories.md
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+
+plugins:
+  - gen-files:
+      scripts:
+        - scripts/generate_pages.py
+  - search
+
+theme:
+  name: mkdocs
+
+extra_css:
+  - styles/retro.css
